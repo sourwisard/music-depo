@@ -5,10 +5,10 @@
       "placeholder2": "",
       "placeholder3": "",
       "placeholder4": "",
-      "showOnCheezit": false,
-      "showOnKat": false,
-      "showOnLay": false,
-      "showOnWorker": false
+      "showOnCheezit": true,
+      "showOnKat": true,
+      "showOnLay": true,
+      "showOnWorker": true
     }
   },
   "tracks": [
